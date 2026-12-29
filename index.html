@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My AI@sistance — AI Setup &amp; Automation | Bandar Baru Bangi, Selangor</title>
-<meta name="description" content="Freelance AI setup and automation service in Bandar Baru Bangi, Selangor. Your own AI assistant for work, study and business — from RM100 one-time. No subscription.">
+<meta name="description" content="Freelance AI setup and automation service in Bandar Baru Bangi, Selangor. Your own AI assistant for work, study and business — from RM200 one-time. No subscription.">
 <meta name="theme-color" content="#0b0d12">
 <style>
   :root{
@@ -28,7 +28,7 @@
   }
   .wrap{max-width:var(--max); margin:0 auto; padding:0 20px}
   a{color:var(--brand); text-decoration:none}
-  img,svg{display:block; max-width:100%}
+  img,svg{display:block; max-width:100%; height:auto}
 
   /* NAV */
   .nav{position:sticky; top:0; z-index:20; backdrop-filter:saturate(140%) blur(12px); -webkit-backdrop-filter:saturate(140%) blur(12px); background:rgba(11,13,18,.72); border-bottom:1px solid var(--line)}
@@ -49,7 +49,7 @@
   .hero-grid{display:grid; gap:26px; align-items:center; grid-template-columns:1fr}
   @media(min-width:940px){ .hero-grid{grid-template-columns:1.15fr .85fr; gap:36px} }
   .hero-visual{position:relative; display:flex; justify-content:center}
-  .hero-visual img{width:min(78vw, 340px); border-radius:26px; border:1px solid rgba(91,140,255,.22); box-shadow:0 30px 80px -20px rgba(34,211,238,.35)}
+  .hero-visual img{width:min(72vw, 320px); height:auto; aspect-ratio:1/1; object-fit:cover; border-radius:26px; border:1px solid rgba(91,140,255,.22); box-shadow:0 30px 80px -20px rgba(34,211,238,.35)}
   @media(min-width:940px){ .hero-visual img{width:100%; max-width:420px} }
   .badge{display:inline-flex; align-items:center; gap:8px; font-size:.8rem; font-weight:600; letter-spacing:.02em; color:#bfdbfe; background:rgba(91,140,255,.12); border:1px solid rgba(91,140,255,.35); border-radius:999px; padding:6px 12px}
   .dot{width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px rgba(37,211,102,.18)}
@@ -85,13 +85,25 @@
   .ico{width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg, rgba(91,140,255,.22), rgba(34,211,238,.14)); border:1px solid rgba(91,140,255,.3); color:#93c5fd}
   .ico svg{width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
 
-  .banner{display:flex; gap:16px; align-items:center; padding:18px; border-radius:var(--radius); border:1px solid rgba(167,139,250,.35); background:linear-gradient(135deg, rgba(167,139,250,.14), rgba(34,211,238,.06)); margin-top:14px}
-  .banner img{width:84px; height:84px; border-radius:16px; flex:none; border:1px solid rgba(255,255,255,.08)}
+  .banner{display:flex; flex-wrap:wrap; gap:16px; align-items:center; padding:18px; border-radius:var(--radius); border:1px solid rgba(167,139,250,.35); background:linear-gradient(135deg, rgba(167,139,250,.14), rgba(34,211,238,.06)); margin-top:14px}
+  .banner img{width:84px; height:84px; object-fit:cover; border-radius:16px; flex:none; border:1px solid rgba(255,255,255,.08)}
   .banner h3{margin:0 0 4px; font-size:1.02rem}
   .banner p{margin:0; color:var(--muted); font-size:.93rem}
 
-  .who{display:flex; flex-wrap:wrap; gap:10px}
-  .chip{padding:9px 14px; border-radius:999px; font-size:.9rem; font-weight:600; background:rgba(255,255,255,.04); border:1px solid var(--line)}
+  .packages{display:grid; gap:14px; grid-template-columns:1fr}
+  @media(min-width:560px){ .packages{grid-template-columns:1fr 1fr} }
+  @media(min-width:1000px){ .packages{grid-template-columns:repeat(3,1fr)} }
+  .pkg{--c:#5b8cff; --cg:rgba(91,140,255,.14); --cb:rgba(91,140,255,.42); border-radius:20px; padding:18px 18px 16px; border:1px solid var(--cb); background:linear-gradient(165deg, var(--cg), rgba(21,25,37,.92) 62%); display:flex; flex-direction:column}
+  .pkg-student{--c:#5b8cff; --cg:rgba(91,140,255,.15); --cb:rgba(91,140,255,.45)}
+  .pkg-work{--c:#22d3ee; --cg:rgba(34,211,238,.13); --cb:rgba(34,211,238,.42)}
+  .pkg-business{--c:#a78bfa; --cg:rgba(167,139,250,.15); --cb:rgba(167,139,250,.45)}
+  .pkg-teacher{--c:#f59e0b; --cg:rgba(245,158,11,.13); --cb:rgba(245,158,11,.45)}
+  .pkg-beginner{--c:#34d399; --cg:rgba(52,211,153,.13); --cb:rgba(52,211,153,.42)}
+  .pkg-head{display:flex; align-items:center; gap:10px; margin-bottom:8px}
+  .pkg-emoji{font-size:1.4rem; line-height:1; width:44px; height:44px; flex:none; display:grid; place-items:center; border-radius:13px; background:var(--cg); border:1px solid var(--cb)}
+  .pkg h3{margin:0; font-size:1.02rem; color:#fff; line-height:1.25}
+  .pkg p{margin:0 0 14px; color:var(--muted); font-size:.93rem}
+  .pkg-art{margin-top:auto; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border-radius:14px; border:1px solid var(--cb); background:#0d1018}
 
   .steps{display:grid; gap:14px; grid-template-columns:1fr}
   @media(min-width:820px){ .steps{grid-template-columns:repeat(3,1fr)} }
@@ -193,7 +205,7 @@
           </a>
         </div>
         <div class="facts">
-          <span><span class="tick">✓</span><span data-en="From RM100 one-time" data-bm="Dari RM100 sekali bayar">From RM100 one-time</span></span>
+          <span><span class="tick">✓</span><span data-en="From RM200 one-time" data-bm="Dari RM200 sekali bayar">From RM200 one-time</span></span>
           <span><span class="tick">✓</span><span data-en="No subscription" data-bm="Tiada langganan">No subscription</span></span>
           <span><span class="tick">✓</span><span data-en="Remote or in-person, Selangor" data-bm="Remote atau bersemuka, Selangor">Remote or in-person, Selangor</span></span>
           <span><span class="tick">✓</span><span data-en="English &amp; Bahasa Melayu" data-bm="English &amp; Bahasa Melayu">English &amp; Bahasa Melayu</span></span>
@@ -259,16 +271,43 @@
     </div>
   </section>
 
-  <!-- WHO -->
+  <!-- PACKAGES -->
   <section class="fade-in">
     <div class="kicker" data-en="Who it's for" data-bm="Untuk siapa">Who it's for</div>
-    <h2 data-en="Built for students, workers and small business owners." data-bm="Dibina untuk pelajar, pekerja dan pemilik bisnes kecil.">Built for students, workers and small business owners.</h2>
-    <div class="who">
-      <span class="chip" data-en="🎓 University students" data-bm="🎓 Pelajar universiti">🎓 University students</span>
-      <span class="chip" data-en="💼 Working professionals" data-bm="💼 Pekerja profesional">💼 Working professionals</span>
-      <span class="chip" data-en="🏪 Business owners &amp; freelancers" data-bm="🏪 Pemilik bisnes &amp; freelancer">🏪 Business owners &amp; freelancers</span>
-      <span class="chip" data-en="🧑‍🏫 Teachers &amp; researchers" data-bm="🧑‍🏫 Guru &amp; penyelidik">🧑‍🏫 Teachers &amp; researchers</span>
-      <span class="chip" data-en="🌱 Complete beginners welcome" data-bm="🌱 Pemula amat dialu-alukan">🌱 Complete beginners welcome</span>
+    <h2 data-en="Five packages — pick the one that fits your life." data-bm="Lima pakej — pilih yang sesuai dengan hidup anda.">Five packages — pick the one that fits your life.</h2>
+    <p class="lead" data-en="Every package is set up the same way — what changes is what your assistant helps you manage every day." data-bm="Setiap pakej disiapkan cara yang sama — yang berbeza ialah apa yang pembantu anda bantu uruskan setiap hari.">Every package is set up the same way — what changes is what your assistant helps you manage every day.</p>
+    <div class="packages">
+
+      <article class="pkg pkg-student">
+        <div class="pkg-head"><span class="pkg-emoji">🎓</span><h3 data-en="University students" data-bm="Pelajar universiti">University students</h3></div>
+        <p data-en="Assignments, research summaries, revision notes and study planning." data-bm="Tugasan, ringkasan rujukan, nota ulang kaji dan perancangan belajar.">Assignments, research summaries, revision notes and study planning.</p>
+        <img class="pkg-art" src="assets/robot-pkg-student.webp" width="420" height="420" alt="AI assistant robot for university students" loading="lazy">
+      </article>
+
+      <article class="pkg pkg-work">
+        <div class="pkg-head"><span class="pkg-emoji">💼</span><h3 data-en="Working professionals" data-bm="Pekerja profesional">Working professionals</h3></div>
+        <p data-en="Emails, reports, meeting notes, research and daily task planning." data-bm="Email, laporan, nota mesyuarat, kajian dan perancangan tugasan harian.">Emails, reports, meeting notes, research and daily task planning.</p>
+        <img class="pkg-art" src="assets/robot-pkg-work.webp" width="420" height="420" alt="AI assistant robot for working professionals" loading="lazy">
+      </article>
+
+      <article class="pkg pkg-business">
+        <div class="pkg-head"><span class="pkg-emoji">🏪</span><h3 data-en="Business owners &amp; freelancers" data-bm="Pemilik bisnes &amp; freelancer">Business owners &amp; freelancers</h3></div>
+        <p data-en="Quotes, invoices, customer replies, content and light workflow automation." data-bm="Sebut harga, invois, balasan pelanggan, kandungan dan automasi aliran kerja ringkas.">Quotes, invoices, customer replies, content and light workflow automation.</p>
+        <img class="pkg-art" src="assets/robot-pkg-business.webp" width="420" height="420" alt="AI assistant robot for business owners and freelancers" loading="lazy">
+      </article>
+
+      <article class="pkg pkg-teacher">
+        <div class="pkg-head"><span class="pkg-emoji">🧑‍🏫</span><h3 data-en="Teachers &amp; researchers" data-bm="Guru &amp; penyelidik">Teachers &amp; researchers</h3></div>
+        <p data-en="Lesson plans, slides, worksheets, marking feedback and literature summaries." data-bm="Rancangan pengajaran, slaid, lembaran kerja, maklum balas penilaian dan ringkasan bacaan.">Lesson plans, slides, worksheets, marking feedback and literature summaries.</p>
+        <img class="pkg-art" src="assets/robot-pkg-teacher.webp" width="420" height="420" alt="AI assistant robot for teachers and researchers" loading="lazy">
+      </article>
+
+      <article class="pkg pkg-beginner">
+        <div class="pkg-head"><span class="pkg-emoji">🌱</span><h3 data-en="Complete beginners" data-bm="Pemula sepenuhnya">Complete beginners</h3></div>
+        <p data-en="Guided setup, a simple daily assistant and reminders — learn AI step by step." data-bm="Setup berpandu, pembantu harian ringkas dan peringatan — belajar AI langkah demi langkah.">Guided setup, a simple daily assistant and reminders — learn AI step by step.</p>
+        <img class="pkg-art" src="assets/robot-pkg-beginner.webp" width="420" height="420" alt="AI assistant robot for complete beginners" loading="lazy">
+      </article>
+
     </div>
   </section>
 
@@ -312,7 +351,7 @@
           <div class="stat"><b>20+</b><span data-en="years in multimedia &amp; IT" data-bm="tahun dalam multimedia &amp; IT">years in multimedia &amp; IT</span></div>
           <div class="stat"><b>3</b><span data-en="years in AI automation" data-bm="tahun dalam automasi AI">years in AI automation</span></div>
           <div class="stat"><b>1</b><span data-en="week typical setup time" data-bm="minggu masa setup biasa">week typical setup time</span></div>
-          <div class="stat"><b>RM100</b><span data-en="starting price, one-time" data-bm="harga permulaan, sekali bayar">starting price, one-time</span></div>
+          <div class="stat"><b>RM200</b><span data-en="starting price, one-time" data-bm="harga permulaan, sekali bayar">starting price, one-time</span></div>
         </div>
       </div>
     </div>
@@ -323,7 +362,7 @@
     <div class="kicker" data-en="Pricing" data-bm="Harga">Pricing</div>
     <h2 data-en="One fair price. No monthly fee. Ever." data-bm="Satu harga adil. Tiada yuran bulanan. Selamanya.">One fair price. No monthly fee. Ever.</h2>
     <div class="price-card">
-      <p class="price-big" data-en="From RM100" data-bm="Dari RM100">From RM100</p>
+      <p class="price-big" data-en="From RM200" data-bm="Dari RM200">From RM200</p>
       <p class="price-note" data-en="One-time fee (MYR). Final quote depends on the scope of your setup — agreed up front, before any work starts. No subscription, no hidden charges." data-bm="Bayaran sekali (MYR). Harga akhir bergantung pada skop setup anda — dipersetujui awal, sebelum kerja bermula. Tiada langganan, tiada caj tersembunyi.">One-time fee (MYR). Final quote depends on the scope of your setup — agreed up front, before any work starts. No subscription, no hidden charges.</p>
       <ul>
         <li><span class="tick">✓</span><span data-en="Full installation and configuration on your own computer" data-bm="Pemasangan dan konfigurasi penuh pada komputer anda sendiri">Full installation and configuration on your own computer</span></li>
@@ -357,7 +396,7 @@
     </details>
     <details>
       <summary data-en="Do I have to pay monthly?" data-bm="Kena bayar setiap bulan?">Do I have to pay monthly?</summary>
-      <p data-en="No. You pay a one-time setup fee starting from RM100. For using the AI itself you use your own API key, which you top up yourself only when you need it." data-bm="Tidak. Anda bayar yuran setup sekali sahaja, bermula dari RM100. Untuk guna AI, anda guna API key sendiri — anda top up sendiri hanya bila perlu.">No. You pay a one-time setup fee starting from RM100. For using the AI itself you use your own API key, which you top up yourself only when you need it.</p>
+      <p data-en="No. You pay a one-time setup fee starting from RM200. For using the AI itself you use your own API key, which you top up yourself only when you need it." data-bm="Tidak. Anda bayar yuran setup sekali sahaja, bermula dari RM200. Untuk guna AI, anda guna API key sendiri — anda top up sendiri hanya bila perlu.">No. You pay a one-time setup fee starting from RM200. For using the AI itself you use your own API key, which you top up yourself only when you need it.</p>
     </details>
     <details>
       <summary data-en="How do I pay?" data-bm="Bagaimana saya bayar?">How do I pay?</summary>
