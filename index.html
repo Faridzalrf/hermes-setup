@@ -120,7 +120,14 @@
   .about p{color:var(--muted); margin:0 0 12px}
   .tools{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
   .tool{font-size:.8rem; font-weight:600; padding:5px 10px; border-radius:9px; border:1px solid rgba(91,140,255,.3); background:rgba(91,140,255,.1); color:#bfdbfe}
-  .skills{margin-top:18px; padding-top:16px; border-top:1px solid var(--line); display:grid; gap:10px}
+  .skills-dd{margin-top:18px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.02); padding:0 16px}
+  .skills-dd summary{cursor:pointer; padding:14px 0; font-weight:650; font-size:.95rem; list-style:none; display:flex; align-items:center; gap:8px}
+  .skills-dd summary::-webkit-details-marker{display:none}
+  .skills-dd summary::after{content:"+"; margin-left:auto; color:var(--brand2); font-weight:700}
+  .skills-dd[open] summary::after{content:"–"}
+  .skills-dd .tool{font-size:.68rem; padding:3px 7px; border-radius:6px; font-weight:600}
+  .badge-xs{font-size:.62rem; font-weight:700; letter-spacing:.04em; padding:2px 6px; border-radius:999px; background:rgba(91,140,255,.16); border:1px solid rgba(91,140,255,.4); color:#bfdbfe}
+  .skills{padding:0 0 14px; display:grid; gap:9px}
   .skill-row{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
   .skill-lbl{font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); flex:0 0 100%; margin-bottom:2px}
   @media(min-width:700px){ .skill-lbl{flex:0 0 150px; margin-bottom:0} }
@@ -381,10 +388,10 @@
         <div class="stats">
           <div class="stat"><b>23</b><span data-en="years in multimedia &amp; IT" data-bm="tahun dalam multimedia &amp; IT">years in multimedia &amp; IT</span></div>
           <div class="stat"><b>3</b><span data-en="years in AI automation" data-bm="tahun dalam automasi AI">years in AI automation</span></div>
-          <div class="stat"><b>1</b><span data-en="week typical setup time" data-bm="minggu masa setup biasa">week typical setup time</span></div>
-          <div class="stat"><b>RM200</b><span data-en="starting price, one-time" data-bm="harga permulaan, sekali bayar">starting price, one-time</span></div>
         </div>
       </div>
+      <details class="skills-dd">
+        <summary><span data-en="Skills &amp; tools" data-bm="Kemahiran &amp; alat">Skills &amp; tools</span> <span class="badge-xs">44</span></summary>
       <div class="skills">
         <div class="skill-row"><span class="skill-lbl" data-en="AI &amp; automation" data-bm="AI &amp; automasi">AI &amp; automation</span><div class="tools"><span class="tool">n8n</span><span class="tool">Gemini</span><span class="tool">Google AI Studio</span><span class="tool">Apps Script</span><span class="tool">Hermes Agent</span><span class="tool">Claude Code</span></div></div>
         <div class="skill-row"><span class="skill-lbl" data-en="Languages &amp; web" data-bm="Bahasa &amp; web">Languages &amp; web</span><div class="tools"><span class="tool">JavaScript</span><span class="tool">HTML5</span><span class="tool">CSS</span><span class="tool">PHP</span><span class="tool">Node.js</span><span class="tool">Vue</span><span class="tool">Next.js</span><span class="tool">Electron</span><span class="tool">ActionScript</span><span class="tool">Java</span><span class="tool">Visual Basic</span><span class="tool">ASP</span><span class="tool">XML</span></div></div>
@@ -393,6 +400,7 @@
         <div class="skill-row"><span class="skill-lbl" data-en="Database &amp; server" data-bm="Pangkalan data &amp; server">Database &amp; server</span><div class="tools"><span class="tool">MySQL</span><span class="tool">IIS</span><span class="tool">Apache</span><span class="tool">Windows</span><span class="tool">Linux</span></div></div>
         <div class="skill-row"><span class="skill-lbl" data-en="Media &amp; design" data-bm="Media &amp; reka bentuk">Media &amp; design</span><div class="tools"><span class="tool">Photoshop</span><span class="tool">Illustrator</span><span class="tool">Flash</span><span class="tool">Flex</span><span class="tool">Sony Vegas</span><span class="tool">Sound Forge</span><span class="tool">Sonar</span></div></div>
       </div>
+      </details>
     </div>
   </section>
 
