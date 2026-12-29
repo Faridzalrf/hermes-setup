@@ -118,7 +118,12 @@
   @media(min-width:820px){ .about-grid{grid-template-columns:1.1fr .9fr} }
   .about p{color:var(--muted); margin:0 0 12px}
   .tools{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
-  .tool{font-size:.82rem; font-weight:600; padding:6px 11px; border-radius:9px; border:1px solid rgba(91,140,255,.3); background:rgba(91,140,255,.1); color:#bfdbfe}
+  .tool{font-size:.8rem; font-weight:600; padding:5px 10px; border-radius:9px; border:1px solid rgba(91,140,255,.3); background:rgba(91,140,255,.1); color:#bfdbfe}
+  .skills{margin-top:18px; padding-top:16px; border-top:1px solid var(--line); display:grid; gap:10px}
+  .skill-row{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+  .skill-lbl{font-size:.72rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); flex:0 0 100%; margin-bottom:2px}
+  @media(min-width:700px){ .skill-lbl{flex:0 0 150px; margin-bottom:0} }
+  .skill-row .tools{display:flex; flex-wrap:wrap; gap:7px; margin:0; flex:1 1 220px}
   .stats{display:grid; grid-template-columns:1fr 1fr; gap:12px}
   .stat{padding:16px; border-radius:14px; border:1px solid var(--line); background:rgba(255,255,255,.03)}
   .stat b{display:block; font-size:1.5rem; letter-spacing:-.02em; background:linear-gradient(90deg,#93c5fd,#22d3ee); -webkit-background-clip:text; background-clip:text; color:transparent}
@@ -340,18 +345,21 @@
     <div class="about-card">
       <div class="about-grid">
         <div class="about">
-          <p data-en="I'm Farid — a freelance AI automation specialist based in Bandar Baru Bangi, Selangor. I build practical AI setups for individuals, students and small businesses." data-bm="Saya Farid — freelance pakar automasi AI yang berpangkalan di Bandar Baru Bangi, Selangor. Saya bina setup AI yang praktikal untuk individu, pelajar dan bisnes kecil.">I'm Farid — a freelance AI automation specialist based in Bandar Baru Bangi, Selangor. I build practical AI setups for individuals, students and small businesses.</p>
-          <p data-en="20 years in multimedia and IT development, and 3 years focused on AI automation — from n8n workflows to Gemini and Google AI Studio integrations, Apps Script, Vue, Next.js and custom AI tools." data-bm="20 tahun dalam multimedia dan pembangunan IT, dan 3 tahun fokus kepada automasi AI — dari workflow n8n hingga integrasi Gemini dan Google AI Studio, Apps Script, Vue, Next.js dan alat AI tersuai.">20 years in multimedia and IT development, and 3 years focused on AI automation — from n8n workflows to Gemini and Google AI Studio integrations, Apps Script, Vue, Next.js and custom AI tools.</p>
-          <div class="tools">
-            <span class="tool">n8n</span><span class="tool">Gemini</span><span class="tool">Google AI Studio</span><span class="tool">Apps Script</span><span class="tool">Vue</span><span class="tool">Next.js</span><span class="tool">HTML</span><span class="tool">AI tools</span>
-          </div>
+          <p data-en="I'm Faridzal Rezza Firdaus (Farid) — a freelance AI automation specialist based in Bandar Baru Bangi, Selangor. I build practical AI setups for individuals, students and small businesses." data-bm="Saya Faridzal Rezza Firdaus (Farid) — freelance pakar automasi AI yang berpangkalan di Bandar Baru Bangi, Selangor. Saya bina setup AI yang praktikal untuk individu, pelajar dan bisnes kecil.">I'm Faridzal Rezza Firdaus (Farid) — a freelance AI automation specialist based in Bandar Baru Bangi, Selangor. I build practical AI setups for individuals, students and small businesses.</p>
+          <p data-en="23 years in multimedia and IT development — multimedia programming, courseware and web applications for education companies — and 3 years focused on AI automation: n8n workflows, Gemini and Google AI Studio integrations, Apps Script, Vue, Next.js and custom AI tools." data-bm="23 tahun dalam multimedia dan pembangunan IT — pengaturcaraan multimedia, courseware dan aplikasi web untuk syarikat pendidikan — dan 3 tahun fokus kepada automasi AI: workflow n8n, integrasi Gemini dan Google AI Studio, Apps Script, Vue, Next.js dan alat AI tersuai.">23 years in multimedia and IT development — multimedia programming, courseware and web applications for education companies — and 3 years focused on AI automation: n8n workflows, Gemini and Google AI Studio integrations, Apps Script, Vue, Next.js and custom AI tools.</p>
         </div>
         <div class="stats">
-          <div class="stat"><b>20+</b><span data-en="years in multimedia &amp; IT" data-bm="tahun dalam multimedia &amp; IT">years in multimedia &amp; IT</span></div>
+          <div class="stat"><b>23</b><span data-en="years in multimedia &amp; IT" data-bm="tahun dalam multimedia &amp; IT">years in multimedia &amp; IT</span></div>
           <div class="stat"><b>3</b><span data-en="years in AI automation" data-bm="tahun dalam automasi AI">years in AI automation</span></div>
           <div class="stat"><b>1</b><span data-en="week typical setup time" data-bm="minggu masa setup biasa">week typical setup time</span></div>
           <div class="stat"><b>RM200</b><span data-en="starting price, one-time" data-bm="harga permulaan, sekali bayar">starting price, one-time</span></div>
         </div>
+      </div>
+      <div class="skills">
+        <div class="skill-row"><span class="skill-lbl" data-en="AI &amp; automation" data-bm="AI &amp; automasi">AI &amp; automation</span><div class="tools"><span class="tool">n8n</span><span class="tool">Gemini</span><span class="tool">Google AI Studio</span><span class="tool">Apps Script</span><span class="tool">Vue</span><span class="tool">Next.js</span></div></div>
+        <div class="skill-row"><span class="skill-lbl" data-en="Languages" data-bm="Bahasa pengaturcaraan">Languages</span><div class="tools"><span class="tool">JavaScript</span><span class="tool">HTML5</span><span class="tool">CSS</span><span class="tool">PHP</span><span class="tool">Node.js</span><span class="tool">Electron</span><span class="tool">ActionScript</span><span class="tool">Java</span><span class="tool">Visual Basic</span><span class="tool">ASP</span><span class="tool">XML</span></div></div>
+        <div class="skill-row"><span class="skill-lbl" data-en="Media &amp; design" data-bm="Media &amp; reka bentuk">Media &amp; design</span><div class="tools"><span class="tool">Photoshop</span><span class="tool">Illustrator</span><span class="tool">Flash</span><span class="tool">Flex</span><span class="tool">Sony Vegas</span><span class="tool">Sound Forge</span><span class="tool">Sonar</span></div></div>
+        <div class="skill-row"><span class="skill-lbl" data-en="Database &amp; server" data-bm="Pangkalan data &amp; server">Database &amp; server</span><div class="tools"><span class="tool">MySQL</span><span class="tool">IIS</span><span class="tool">Apache</span><span class="tool">Windows</span><span class="tool">Linux</span></div></div>
       </div>
     </div>
   </section>
@@ -468,7 +476,7 @@
 <footer>
   <div class="wrap">
     <span><span class="logo" style="font-size:.95rem">My AI<span class="at">@</span>sistance</span> — <span data-en="AI setup &amp; automation for real life." data-bm="Setup &amp; automasi AI untuk kehidupan sebenar.">AI setup &amp; automation for real life.</span></span>
-    <span data-en="Operated by Farid · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065" data-bm="Dikendalikan oleh Farid · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065">Operated by Farid · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065</span>
+    <span data-en="Operated by Faridzal Rezza Firdaus · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065" data-bm="Dikendalikan oleh Faridzal Rezza Firdaus · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065">Operated by Faridzal Rezza Firdaus · Bandar Baru Bangi, Selangor, Malaysia · faridzalrf@gmail.com · +60 10-869 9065</span>
     <span><a href="terms.html" data-en="Terms of Service" data-bm="Terma Perkhidmatan">Terms of Service</a> · <a href="privacy.html" data-en="Privacy Policy" data-bm="Polisi Privasi">Privacy Policy</a></span>
   </div>
 </footer>
