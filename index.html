@@ -3,82 +3,434 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hermes AI Assistant — Setup &amp; Installation (Freelance)</title>
-<meta name="description" content="Freelance service: one-time setup and installation of Hermes AI Assistant on your own computer. Remote delivery. One-time fee, no subscription.">
+<title>My AI@sistance — AI Setup &amp; Assistance | Selangor, Malaysia</title>
+<meta name="description" content="Freelance AI setup service in Selangor, Malaysia. I build your own AI assistant environment for work, study and business — one-time setup, use it forever. No subscription.">
+<meta name="theme-color" content="#0b0d12">
 <style>
   :root{
-    --bg:#0f1115; --card:#171a21; --text:#e8eaed; --muted:#9aa3af;
-    --accent:#3b82f6; --line:#262b36;
+    --bg:#0b0d12;
+    --bg2:#11141c;
+    --card:#151925;
+    --line:#232838;
+    --text:#eef1f6;
+    --muted:#98a2b3;
+    --brand:#5b8cff;
+    --brand2:#22d3ee;
+    --accent:#a78bfa;
+    --green:#25d366;
+    --radius:18px;
+    --max:1080px;
   }
   *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
   body{
-    margin:0; background:var(--bg); color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.55; padding:24px 16px 48px;
+    margin:0;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(91,140,255,.20), transparent 60%),
+      radial-gradient(700px 420px at -10% 10%, rgba(34,211,238,.14), transparent 60%),
+      radial-gradient(800px 500px at 50% 110%, rgba(167,139,250,.12), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
     -webkit-text-size-adjust:100%;
   }
-  main{max-width:640px; margin:0 auto}
-  header{padding:8px 0 20px; border-bottom:1px solid var(--line); margin-bottom:24px}
-  h1{font-size:1.5rem; line-height:1.25; margin:0 0 8px}
-  .tag{color:var(--muted); font-size:.95rem; margin:0}
-  h2{font-size:1.05rem; margin:28px 0 10px; letter-spacing:.01em}
-  p{margin:0 0 12px}
-  ul{margin:0 0 12px; padding-left:20px}
-  li{margin-bottom:6px}
-  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px}
-  .card + .card{margin-top:14px}
-  .price{font-size:1.6rem; font-weight:700; margin:0 0 4px}
-  .muted{color:var(--muted); font-size:.92rem}
-  a{color:var(--accent); text-decoration:none}
-  a:hover{text-decoration:underline}
-  .btn{
-    display:block; text-align:center; background:var(--accent); color:#fff;
-    font-weight:600; padding:14px 16px; border-radius:12px; margin-top:14px;
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 20px}
+  a{color:var(--brand); text-decoration:none}
+  img,svg{display:block; max-width:100%}
+
+  /* NAV */
+  .nav{
+    position:sticky; top:0; z-index:20;
+    backdrop-filter:saturate(140%) blur(12px);
+    -webkit-backdrop-filter:saturate(140%) blur(12px);
+    background:rgba(11,13,18,.72);
+    border-bottom:1px solid var(--line);
   }
-  .btn:hover{text-decoration:none; opacity:.95}
-  footer{margin-top:36px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem}
+  .nav-in{max-width:var(--max); margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:14px}
+  .logo{
+    font-weight:800; font-size:1.06rem; letter-spacing:-.02em;
+    background:linear-gradient(90deg,#ffffff 0%, #93c5fd 45%, #22d3ee 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    white-space:nowrap;
+  }
+  .logo .at{color:var(--accent); -webkit-text-fill-color:var(--accent)}
+  .nav-spacer{flex:1}
+  .lang{
+    display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden;
+    background:rgba(255,255,255,.03);
+  }
+  .lang button{
+    border:0; background:transparent; color:var(--muted);
+    font:inherit; font-size:.82rem; font-weight:600; padding:7px 12px; cursor:pointer;
+  }
+  .lang button.on{background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff}
+  .nav-cta{
+    display:none; padding:8px 14px; border-radius:999px; font-weight:600; font-size:.86rem;
+    background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff;
+  }
+  @media(min-width:720px){ .nav-cta{display:inline-block} }
+
+  /* HERO */
+  .hero{padding:56px 0 28px}
+  .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:.8rem; font-weight:600; letter-spacing:.02em;
+    color:#bfdbfe; background:rgba(91,140,255,.12);
+    border:1px solid rgba(91,140,255,.35); border-radius:999px; padding:6px 12px;
+  }
+  .dot{width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+  h1{
+    font-size:clamp(2rem, 6.4vw, 3.5rem); line-height:1.08; letter-spacing:-.03em;
+    margin:18px 0 14px; font-weight:850;
+  }
+  h1 .grad{
+    background:linear-gradient(90deg,#93c5fd 0%, #22d3ee 45%, #a78bfa 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .sub{color:var(--muted); font-size:clamp(1rem,2.6vw,1.15rem); max-width:60ch; margin:0 0 26px}
+  .cta-row{display:flex; flex-direction:column; gap:12px}
+  @media(min-width:560px){ .cta-row{flex-direction:row; flex-wrap:wrap} }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    padding:14px 20px; border-radius:14px; font-weight:700; font-size:.98rem;
+    border:1px solid transparent; transition:transform .15s ease, opacity .15s ease;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn-wa{background:var(--green); color:#062b16}
+  .btn-ghost{background:rgba(255,255,255,.04); color:var(--text); border-color:var(--line)}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand2)); color:#fff}
+  .facts{display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:22px; color:var(--muted); font-size:.88rem}
+  .facts span{display:inline-flex; align-items:center; gap:7px}
+  .tick{color:var(--brand2); font-weight:800}
+
+  /* SECTIONS */
+  section{padding:44px 0}
+  h2{font-size:clamp(1.35rem,3.4vw,1.9rem); letter-spacing:-.02em; margin:0 0 10px; line-height:1.2}
+  .lead{color:var(--muted); margin:0 0 24px; max-width:62ch}
+  .kicker{font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand2); margin-bottom:8px}
+
+  .quote{
+    margin:0; padding:22px;
+    border-radius:var(--radius);
+    border:1px solid rgba(91,140,255,.3);
+    background:linear-gradient(135deg, rgba(91,140,255,.12), rgba(34,211,238,.06));
+    font-size:clamp(1.05rem,2.8vw,1.3rem); font-weight:600; line-height:1.45;
+  }
+  .quote small{display:block; margin-top:10px; font-size:.82rem; font-weight:500; color:var(--muted)}
+
+  .grid{display:grid; gap:14px; grid-template-columns:1fr}
+  @media(min-width:620px){ .grid.cols-2{grid-template-columns:1fr 1fr} }
+  @media(min-width:900px){ .grid.cols-3{grid-template-columns:repeat(3,1fr)} }
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px;
+  }
+  .card h3{font-size:1.02rem; margin:12px 0 6px}
+  .card p{margin:0; color:var(--muted); font-size:.94rem}
+  .ico{
+    width:40px; height:40px; border-radius:12px; display:grid; place-items:center;
+    background:linear-gradient(135deg, rgba(91,140,255,.22), rgba(34,211,238,.14));
+    border:1px solid rgba(91,140,255,.3); color:#93c5fd;
+  }
+  .ico svg{width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+
+  .who{display:flex; flex-wrap:wrap; gap:10px}
+  .chip{
+    padding:9px 14px; border-radius:999px; font-size:.9rem; font-weight:600;
+    background:rgba(255,255,255,.04); border:1px solid var(--line);
+  }
+
+  .steps{display:grid; gap:14px; grid-template-columns:1fr}
+  @media(min-width:820px){ .steps{grid-template-columns:repeat(3,1fr)} }
+  .step{position:relative; padding:22px 20px 20px; border-radius:var(--radius); border:1px solid var(--line); background:var(--card)}
+  .num{
+    font-size:.8rem; font-weight:800; letter-spacing:.08em; color:#0b0d12;
+    width:30px; height:30px; border-radius:10px; display:grid; place-items:center;
+    background:linear-gradient(135deg,#93c5fd,#22d3ee); margin-bottom:12px;
+  }
+  .step h3{margin:0 0 6px; font-size:1.02rem}
+  .step p{margin:0; color:var(--muted); font-size:.94rem}
+
+  /* PRICING */
+  .price-card{
+    border-radius:22px; padding:26px;
+    border:1px solid rgba(91,140,255,.35);
+    background:linear-gradient(160deg, rgba(91,140,255,.16), rgba(167,139,250,.08) 55%, rgba(34,211,238,.08));
+  }
+  .price-big{font-size:clamp(1.7rem,5vw,2.4rem); font-weight:850; letter-spacing:-.03em; margin:0 0 4px}
+  .price-card ul{margin:16px 0 20px; padding:0; list-style:none; display:grid; gap:9px}
+  .price-card li{display:flex; gap:10px; align-items:flex-start; font-size:.95rem}
+  .price-card li .tick{margin-top:2px}
+
+  details{border:1px solid var(--line); border-radius:14px; background:var(--card); padding:0 18px; margin-bottom:10px}
+  details summary{cursor:pointer; padding:15px 0; font-weight:650; list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+"; float:right; color:var(--brand2); font-weight:700}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 16px; color:var(--muted); font-size:.94rem}
+
+  /* CONTACT */
+  .contact{border-radius:22px; padding:28px 22px; border:1px solid var(--line); background:var(--card)}
+  .contact-list{display:grid; gap:12px; margin:18px 0 0}
+  .contact-item{display:flex; gap:12px; align-items:center; font-size:.96rem}
+  .contact-item a{color:var(--text); font-weight:650}
+  .contact-item span.lbl{color:var(--muted); font-size:.8rem; display:block; font-weight:500}
+
+  footer{border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:.85rem}
+  footer .wrap{display:flex; flex-direction:column; gap:6px}
+  .fade-in{opacity:0; transform:translateY(10px); transition:opacity .6s ease, transform .6s ease}
+  .fade-in.vis{opacity:1; transform:none}
+  @media (prefers-reduced-motion: reduce){ .fade-in{opacity:1; transform:none; transition:none} }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Hermes AI Assistant — Setup &amp; Installation</h1>
-    <p class="tag">Freelance service · Delivered remotely · One-time fee</p>
-  </header>
 
-  <h2>What I do</h2>
-  <p>I set up Hermes AI Assistant on your own computer — installed, configured, tested and ready to use with Telegram. Service is delivered remotely, worldwide.</p>
-
-  <h2>What's included</h2>
-  <ul>
-    <li>Full installation on your Windows PC</li>
-    <li>Configuration and connection to your Telegram account</li>
-    <li>Testing until it works end to end</li>
-    <li>Basic handover so you know how to use it day to day</li>
-  </ul>
-
-  <div class="card">
-    <h2 style="margin-top:0">Pricing</h2>
-    <p class="price">One-time fee</p>
-    <p>No subscription, no monthly fee. You use your own API key.</p>
-    <p class="muted">Message me for a quote — price is confirmed before any work starts.</p>
+<header class="nav">
+  <div class="nav-in">
+    <span class="logo">My AI<span class="at">@</span>sistance</span>
+    <span class="nav-spacer"></span>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" class="on" type="button">EN</button>
+      <button id="btn-bm" type="button">BM</button>
+    </div>
+    <a class="nav-cta" href="https://wa.me/metoofrf" target="_blank" rel="noopener" data-en="Book a session" data-bm="Tempah sesi">Book a session</a>
   </div>
+</header>
 
-  <div class="card">
-    <h2 style="margin-top:0">Contact</h2>
-    <p>Email: <a href="mailto:faridzalrf@gmail.com">faridzalrf@gmail.com</a></p>
-    <a class="btn" href="mailto:faridzalrf@gmail.com?subject=Hermes%20Setup%20Enquiry">Email me to book a setup</a>
-  </div>
+<main class="wrap">
 
-  <h2>Refund &amp; Cancellation Policy</h2>
-  <p>Full refund if the setup cannot be completed. Free cancellation any time before work starts. Once setup is completed and handed over, the service is non-refundable.</p>
+  <!-- HERO -->
+  <section class="hero">
+    <span class="badge"><span class="dot"></span><span data-en="Freelance AI setup · Selangor, Malaysia" data-bm="Servis setup AI · Selangor, Malaysia">Freelance AI setup · Selangor, Malaysia</span></span>
+    <h1>
+      <span data-en="Put AI to work in your life — " data-bm="Guna AI dalam hidup anda — ">Put AI to work in your life — </span><span class="grad" data-en="set up once, use forever." data-bm="setup sekali, guna selamanya.">set up once, use forever.</span>
+    </h1>
+    <p class="sub" data-en="My AI@sistance builds your own AI assistant environment — for work, study, business and everyday life. One setup session, fully configured, and it stays yours for good." data-bm="My AI@sistance bina persekitaran pembantu AI anda sendiri — untuk kerja, pelajaran, bisnes dan kehidupan harian. Satu sesi setup, siap dikonfigurasi, dan kekal milik anda selamanya.">My AI@sistance builds your own AI assistant environment — for work, study, business and everyday life. One setup session, fully configured, and it stays yours for good.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/metoofrf" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1s-.6.8-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.3 0-.4.1-.6l.4-.5c.1-.2.1-.3 0-.5L9.8 8c-.1-.3-.3-.3-.5-.3h-.4a.9.9 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.3 4.3 0 0 0 .9 2.3 9.8 9.8 0 0 0 3.8 3.4c1.4.6 1.9.6 2.6.5a2.2 2.2 0 0 0 1.5-1 1.8 1.8 0 0 0 .1-1c0-.1-.2-.2-.4-.3Z"/></svg>
+        <span data-en="WhatsApp @metoofrf" data-bm="WhatsApp @metoofrf">WhatsApp @metoofrf</span>
+      </a>
+      <a class="btn btn-ghost" href="mailto:faridzalrf@gmail.com?subject=My%20AI%40sistance%20—%20Session%20enquiry">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+        <span data-en="Email enquiry" data-bm="Hantar email">Email enquiry</span>
+      </a>
+    </div>
+    <div class="facts">
+      <span><span class="tick">✓</span><span data-en="One-time fee" data-bm="Bayaran sekali">One-time fee</span></span>
+      <span><span class="tick">✓</span><span data-en="No subscription" data-bm="Tiada langganan">No subscription</span></span>
+      <span><span class="tick">✓</span><span data-en="Remote — anywhere" data-bm="Remote — mana-mana">Remote — anywhere</span></span>
+      <span><span class="tick">✓</span><span data-en="English &amp; Bahasa Melayu" data-bm="English &amp; Bahasa Melayu">English &amp; Bahasa Melayu</span></span>
+    </div>
+  </section>
 
-  <h2>Service Terms</h2>
-  <p>This is a one-time installation service. No physical goods are sold or shipped. All communication and delivery happen online.</p>
+  <!-- QUOTE -->
+  <section class="fade-in">
+    <blockquote class="quote">
+      <span data-en="“Who says getting AI set up has to cost thousands? One session is all it takes — after that, your AI assistant is ready for work, study and business, every single day.”" data-bm="“Siapa kata nak setup AI kena bayar ribu-ribu? Satu sesi sudah cukup — lepas itu, pembantu AI anda sedia untuk kerja, pelajaran dan bisnes, setiap hari.”">“Who says getting AI set up has to cost thousands? One session is all it takes — after that, your AI assistant is ready for work, study and business, every single day.”</span>
+      <small data-en="— My AI@sistance" data-bm="— My AI@sistance">— My AI@sistance</small>
+    </blockquote>
+  </section>
 
-  <footer>
-    Operated by Farid — individual freelance service provider.
-  </footer>
+  <!-- SCOPE -->
+  <section class="fade-in">
+    <div class="kicker" data-en="Scope of service" data-bm="Skop perkhidmatan">Scope of service</div>
+    <h2 data-en="Your own AI environment — built around your real life." data-bm="Persekitaran AI anda sendiri — dibina ikut kehidupan sebenar.">Your own AI environment — built around your real life.</h2>
+    <p class="lead" data-en="I help you create a working AI environment that follows you across your career, studies and daily routines — not just a chatbot in a browser tab." data-bm="Saya bantu anda wujudkan persekitaran AI yang berfungsi untuk kerjaya, pelajaran dan rutin harian — bukan sekadar chatbot dalam tab browser.">I help you create a working AI environment that follows you across your career, studies and daily routines — not just a chatbot in a browser tab.</p>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3 data-en="Personal AI assistant" data-bm="Pembantu AI peribadi">Personal AI assistant</h3>
+        <p data-en="Your assistant set up on your computer and connected to Telegram, ready to use every day." data-bm="Pembantu anda dipasang pada komputer dan disambungkan ke Telegram, sedia digunakan setiap hari.">Your assistant set up on your computer and connected to Telegram, ready to use every day.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a1 1 0 0 1 1-1h9l5 5v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1Z"/><path d="M8 13h8M8 16h5M8 10h3"/></svg></div>
+        <h3 data-en="Work &amp; study workflows" data-bm="Aliran kerja &amp; belajar">Work &amp; study workflows</h3>
+        <p data-en="Templates for assignments, research, emails, reports, slides and daily planning." data-bm="Templat untuk tugasan, penyelidikan, email, laporan, slaid dan perancangan harian.">Templates for assignments, research, emails, reports, slides and daily planning.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/></svg></div>
+        <h3 data-en="Connected to your tools" data-bm="Disambung ke alat anda">Connected to your tools</h3>
+        <p data-en="Email, calendar, Drive and docs linked so the assistant can actually get things done." data-bm="Email, kalendar, Drive dan dokumen disambung supaya pembantu benar-benar boleh buat kerja.">Email, calendar, Drive and docs linked so the assistant can actually get things done.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3 data-en="Reminders &amp; automation" data-bm="Peringatan &amp; automasi">Reminders &amp; automation</h3>
+        <p data-en="Scheduled tasks that remind you, follow up and organise your week automatically." data-bm="Tugasan berjadual yang mengingatkan anda, follow-up dan susun minggu anda secara automatik.">Scheduled tasks that remind you, follow up and organise your week automatically.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 8.3 8 10 4.6-1.7 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3 data-en="Your data stays yours" data-bm="Data anda kekal milik anda">Your data stays yours</h3>
+        <p data-en="You use your own API key on your own machine — I never hold your accounts or your private data." data-bm="Anda guna API key sendiri pada mesin sendiri — saya tidak simpan akaun atau data peribadi anda.">You use your own API key on your own machine — I never hold your accounts or your private data.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H4z"/><path d="M8 20h8M12 16v4"/><path d="M9 11h6"/></svg></div>
+        <h3 data-en="Coaching &amp; handover" data-bm="Coaching &amp; penyerahan">Coaching &amp; handover</h3>
+        <p data-en="You learn how to use it yourself — in English or Bahasa Melayu — with follow-up support after setup." data-bm="Anda belajar guna sendiri — dalam English atau Bahasa Melayu — dengan sokongan susulan selepas setup.">You learn how to use it yourself — in English or Bahasa Melayu — with follow-up support after setup.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="fade-in">
+    <div class="kicker" data-en="Who it's for" data-bm="Untuk siapa">Who it's for</div>
+    <h2 data-en="Built for students, workers and small business owners." data-bm="Dibina untuk pelajar, pekerja dan pemilik bisnes kecil.">Built for students, workers and small business owners.</h2>
+    <div class="who">
+      <span class="chip" data-en="🎓 University students" data-bm="🎓 Pelajar universiti">🎓 University students</span>
+      <span class="chip" data-en="💼 Working professionals" data-bm="💼 Pekerja profesional">💼 Working professionals</span>
+      <span class="chip" data-en="🏪 Business owners &amp; freelancers" data-bm="🏪 Pemilik bisnes &amp; freelancer">🏪 Business owners &amp; freelancers</span>
+      <span class="chip" data-en="🧑‍🏫 Teachers &amp; researchers" data-bm="🧑‍🏫 Guru &amp; penyelidik">🧑‍🏫 Teachers &amp; researchers</span>
+      <span class="chip" data-en="🌱 Complete beginners welcome" data-bm="🌱 Pemula amat dialu-alukan">🌱 Complete beginners welcome</span>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="fade-in">
+    <div class="kicker" data-en="How it works" data-bm="Cara ia berfungsi">How it works</div>
+    <h2 data-en="Three steps. One session. Done." data-bm="Tiga langkah. Satu sesi. Siap.">Three steps. One session. Done.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3 data-en="Chat on WhatsApp" data-bm="Chat di WhatsApp">Chat on WhatsApp</h3>
+        <p data-en="Tell me what you do and what you want AI to help with. We book a meeting session that suits you." data-bm="Ceritakan apa anda buat dan apa yang anda nak AI tolong. Kita tempah sesi meeting mengikut kesesuaian anda.">Tell me what you do and what you want AI to help with. We book a meeting session that suits you.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3 data-en="Remote setup session" data-bm="Sesi setup remote">Remote setup session</h3>
+        <p data-en="We set it up together online — installation, configuration, connections and testing until everything works." data-bm="Kita setup bersama secara online — pemasangan, konfigurasi, sambungan dan ujian sehingga semuanya berfungsi.">We set it up together online — installation, configuration, connections and testing until everything works.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3 data-en="Use it forever" data-bm="Guna selamanya">Use it forever</h3>
+        <p data-en="You get a short handover so you can run it yourself. One-time fee — no monthly bills." data-bm="Anda dapat penyerahan ringkas supaya boleh jalankan sendiri. Bayaran sekali — tiada bil bulanan.">You get a short handover so you can run it yourself. One-time fee — no monthly bills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="fade-in">
+    <div class="kicker" data-en="Pricing" data-bm="Harga">Pricing</div>
+    <h2 data-en="One fair price. No monthly fee. Ever." data-bm="Satu harga adil. Tiada yuran bulanan. Selamanya.">One fair price. No monthly fee. Ever.</h2>
+    <div class="price-card">
+      <p class="price-big" data-en="One-time fee" data-bm="Bayaran sekali">One-time fee</p>
+      <p class="lead" style="margin-bottom:0" data-en="Message me for a quote — the price is agreed up front, before any work starts." data-bm="WhatsApp saya untuk sebut harga — harga dipersetujui awal, sebelum kerja bermula.">Message me for a quote — the price is agreed up front, before any work starts.</p>
+      <ul>
+        <li><span class="tick">✓</span><span data-en="Full installation and configuration on your own computer" data-bm="Pemasangan dan konfigurasi penuh pada komputer anda sendiri">Full installation and configuration on your own computer</span></li>
+        <li><span class="tick">✓</span><span data-en="Connected to Telegram, email, calendar and Google Drive" data-bm="Disambung ke Telegram, email, kalendar dan Google Drive">Connected to Telegram, email, calendar and Google Drive</span></li>
+        <li><span class="tick">✓</span><span data-en="Workflow templates for study, work or business" data-bm="Templat aliran kerja untuk belajar, kerja atau bisnes">Workflow templates for study, work or business</span></li>
+        <li><span class="tick">✓</span><span data-en="Live handover session — English or Bahasa Melayu" data-bm="Sesi penyerahan secara langsung — English atau Bahasa Melayu">Live handover session — English or Bahasa Melayu</span></li>
+        <li><span class="tick">✓</span><span data-en="Your own API key — you stay in control, no lock-in" data-bm="API key anda sendiri — anda tetap kawal, tiada lock-in">Your own API key — you stay in control, no lock-in</span></li>
+        <li><span class="tick">✓</span><span data-en="Refund if the setup cannot be completed" data-bm="Refund jika setup tidak dapat diselesaikan">Refund if the setup cannot be completed</span></li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/metoofrf?text=Hi%20My%20AI%40sistance%2C%20I%27d%20like%20a%20quote%20for%20an%20AI%20setup." target="_blank" rel="noopener">
+        <span data-en="Get a quote on WhatsApp" data-bm="Dapatkan sebut harga di WhatsApp">Get a quote on WhatsApp</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="fade-in">
+    <div class="kicker" data-en="FAQ" data-bm="Soalan lazim">FAQ</div>
+    <h2 data-en="Questions, answered." data-bm="Soalan, dijawab.">Questions, answered.</h2>
+
+    <details>
+      <summary data-en="Do I need a powerful computer?" data-bm="Perlukah komputer berkuasa tinggi?">Do I need a powerful computer?</summary>
+      <p data-en="No. A normal Windows laptop or desktop with a stable internet connection is enough. The heavy AI work runs in the cloud." data-bm="Tidak. Laptop atau desktop Windows biasa dengan internet stabil sudah cukup. Kerja AI yang berat berjalan di cloud.">No. A normal Windows laptop or desktop with a stable internet connection is enough. The heavy AI work runs in the cloud.</p>
+    </details>
+    <details>
+      <summary data-en="Do I have to pay monthly?" data-bm="Kena bayar setiap bulan?">Do I have to pay monthly?</summary>
+      <p data-en="No. You pay a one-time setup fee. For using the AI itself you use your own API key, which you top up yourself only when you need it." data-bm="Tidak. Anda bayar yuran setup sekali sahaja. Untuk guna AI, anda guna API key sendiri — anda top up sendiri hanya bila perlu.">No. You pay a one-time setup fee. For using the AI itself you use your own API key, which you top up yourself only when you need it.</p>
+    </details>
+    <details>
+      <summary data-en="I'm not technical at all. Can I still use it?" data-bm="Saya tak pandai IT. Masih boleh guna?">I'm not technical at all. Can I still use it?</summary>
+      <p data-en="Yes. That's exactly who this is for. After the setup session you just chat with your assistant like you message a friend." data-bm="Boleh. Itulah tujuan servis ini. Selepas sesi setup, anda cuma chat dengan pembantu anda macam mesej kawan.">Yes. That's exactly who this is for. After the setup session you just chat with your assistant like you message a friend.</p>
+    </details>
+    <details>
+      <summary data-en="How long does the setup take?" data-bm="Berapa lama setup ambil masa?">How long does the setup take?</summary>
+      <p data-en="Usually one remote session. We do it online together and finish only when everything is tested and working." data-bm="Biasanya satu sesi remote. Kita buat bersama secara online dan siap hanya bila semuanya sudah diuji dan berfungsi.">Usually one remote session. We do it online together and finish only when everything is tested and working.</p>
+    </details>
+    <details>
+      <summary data-en="Where are you based?" data-bm="Di mana anda berada?">Where are you based?</summary>
+      <p data-en="Selangor, Malaysia. Sessions are conducted remotely, so clients from anywhere are welcome." data-bm="Selangor, Malaysia. Sesi dibuat secara remote, jadi client dari mana-mana pun dialu-alukan.">Selangor, Malaysia. Sessions are conducted remotely, so clients from anywhere are welcome.</p>
+    </details>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="fade-in">
+    <div class="contact">
+      <div class="kicker" data-en="Let's talk" data-bm="Jom bincang">Let's talk</div>
+      <h2 data-en="Book a free meeting session." data-bm="Tempah sesi meeting percuma.">Book a free meeting session.</h2>
+      <p class="lead" data-en="Tell me your goals and I'll show you what your AI assistant can do for you — no obligation." data-bm="Ceritakan matlamat anda dan saya tunjukkan apa pembantu AI anda boleh buat — tanpa sebarang obligasi.">Tell me your goals and I'll show you what your AI assistant can do for you — no obligation.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/metoofrf" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1s-.6.8-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.3 0-.4.1-.6l.4-.5c.1-.2.1-.3 0-.5L9.8 8c-.1-.3-.3-.3-.5-.3h-.4a.9.9 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.3 4.3 0 0 0 .9 2.3 9.8 9.8 0 0 0 3.8 3.4c1.4.6 1.9.6 2.6.5a2.2 2.2 0 0 0 1.5-1 1.8 1.8 0 0 0 .1-1c0-.1-.2-.2-.4-.3Z"/></svg>
+          <span data-en="WhatsApp @metoofrf" data-bm="WhatsApp @metoofrf">WhatsApp @metoofrf</span>
+        </a>
+        <a class="btn btn-ghost" href="mailto:faridzalrf@gmail.com?subject=My%20AI%40sistance%20—%20Meeting%20session">
+          <span data-en="Email faridzalrf@gmail.com" data-bm="Email faridzalrf@gmail.com">Email faridzalrf@gmail.com</span>
+        </a>
+      </div>
+      <div class="contact-list">
+        <div class="contact-item">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span><span class="lbl" data-en="Location" data-bm="Lokasi">Location</span>Selangor, Malaysia</span>
+        </div>
+        <div class="contact-item">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span><span class="lbl" data-en="Response time" data-bm="Masa balas">Response time</span><span data-en="Usually within a few hours" data-bm="Biasanya dalam beberapa jam">Usually within a few hours</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<footer>
+  <div class="wrap">
+    <span><span class="logo" style="font-size:.95rem">My AI<span class="at">@</span>sistance</span> — <span data-en="AI setup &amp; assistance for real life." data-bm="Setup &amp; bantuan AI untuk kehidupan sebenar.">AI setup &amp; assistance for real life.</span></span>
+    <span data-en="Operated by Farid · Selangor, Malaysia · faridzalrf@gmail.com" data-bm="Dikendalikan oleh Farid · Selangor, Malaysia · faridzalrf@gmail.com">Operated by Farid · Selangor, Malaysia · faridzalrf@gmail.com</span>
+    <span data-en="Refund &amp; cancellation: full refund if the setup cannot be completed. Free cancellation before work starts." data-bm="Refund &amp; pembatalan: refund penuh jika setup tidak dapat diselesaikan. Pembatalan percuma sebelum kerja bermula.">Refund &amp; cancellation: full refund if the setup cannot be completed. Free cancellation before work starts.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nodes = document.querySelectorAll('[data-en]');
+  var btnEn = document.getElementById('btn-en');
+  var btnBm = document.getElementById('btn-bm');
+
+  function setLang(lang){
+    nodes.forEach(function(n){
+      var v = n.getAttribute(lang === 'bm' ? 'data-bm' : 'data-en');
+      if (v !== null) n.innerHTML = v;
+    });
+    document.documentElement.lang = (lang === 'bm') ? 'ms' : 'en';
+    btnEn.classList.toggle('on', lang !== 'bm');
+    btnBm.classList.toggle('on', lang === 'bm');
+    try { localStorage.setItem('aiassist_lang', lang); } catch(e){}
+  }
+
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+  btnBm.addEventListener('click', function(){ setLang('bm'); });
+
+  try {
+    var saved = localStorage.getItem('aiassist_lang');
+    if (saved === 'bm') setLang('bm');
+  } catch(e){}
+
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('vis'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.fade-in').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.fade-in').forEach(function(el){ el.classList.add('vis'); });
+  }
+})();
+</script>
 </body>
 </html>
